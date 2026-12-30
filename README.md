@@ -1,70 +1,29 @@
-# OwenTech Portfolio
+# OwenTech portfolio (first version)
 
-A modern, responsive personal portfolio website built with **HTML5, CSS3, JavaScript, and Bootstrap 5**.
+My first portfolio website, kept here to show where I started.
 
-## 🌐 Live Demo
+**The current one is at [owentech-official-portfolio.vercel.app](https://owentech-official-portfolio.vercel.app)**, and its code is in [owentech-official-portfolio](https://github.com/Owentech-beep/owentech-official-portfolio).
 
-Coming soon...
+## What it does
 
-## 👨‍💻 About
+- Presents my skills, education, courses and early projects on one page
+- Has an animated contact form that sends an email through a small Express server
 
-This portfolio showcases my skills, education, certifications, and software development projects.
+## Built with
 
-## 🚀 Featured Projects
+HTML, CSS, JavaScript, Bootstrap 5, Node.js, Express and Nodemailer.
 
-### 🥩 Meat Town Butchery
-Business website built with:
+## Run it locally
 
-- EJS
-- Express.js
-- JavaScript
-- CSS3
-- Bootstrap 5
+```bash
+git clone https://github.com/Owentech-beep/owentech-portfolio.git
+cd owentech-portfolio
+npm install
+npm run dev             # http://localhost:3000
+```
 
-Live site: https://meat-town-butchery.onrender.com
+The contact form needs a `.env` file with `EMAIL_USER` and `EMAIL_PASS`. Never commit this file.
 
-### 📈 Forex GUI Calculator
-Java Swing desktop application for:
+---
 
-- Risk calculation
-- Lot size calculation
-- Stop-loss management
-- Position sizing
-
-### ⏱ Stop GUI Watch
-Java desktop stopwatch application featuring:
-
-- Start
-- Stop
-- Reset
-- Timer functionality
-
-## 🎓 Education
-
-- Diploma in Computer Science — Tshwane University of Technology *(in progress)*
-- Millwright Studies — Mechatronics Development Academy
-- Chemical Engineering Diploma Studies — Flavius Mareka TVET College
-
-## 🏆 Certifications & Bootcamps
-
-- **The Complete Full-Stack Web Development Bootcamp** — Dr. Angela Yu
-- **Java Masterclass** — Tim Buchalka
-- **AI Coder: The Complete Claude Code & Coding Agents Course** — Ligency & Ed Donner
-
-## 🛠 Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap 5
-- Node.js
-- Express.js
-- EJS
-- Java
-- Java Swing
-
-## 📫 Connect With Me
-
-- GitHub: https://github.com/Owentech-beep
-
-Built with ❤️ by **OwenTech**
+Built by **[Owen Makhuwila](https://github.com/Owentech-beep)** · [Portfolio](https://owentech-official-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/owen-makhuwila-3772a5428/)
